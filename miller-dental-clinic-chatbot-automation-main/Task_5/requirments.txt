@@ -1,0 +1,5 @@
+# We need thesse libraires for the task for voice search integration, install them using pi:
+# - SpeechRecognition
+# - gtts
+# - playsound
+# - pyaudio

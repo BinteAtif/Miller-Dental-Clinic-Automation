@@ -1,0 +1,12 @@
+# Task 1: Dental Clinic Chatbot Setup
+# No external dependencies required - uses only Python standard library
+
+# The following modules are used (all built-in):
+# - csv (file format handling)
+# - os (file operations)
+# - logging (activity tracking)
+# - pathlib (cross-platform file paths)
+# - difflib (string similarity matching)
+
+# Requirements for Python 3.7 or higher
+# Install Python from: https://www.python.org/downloads/

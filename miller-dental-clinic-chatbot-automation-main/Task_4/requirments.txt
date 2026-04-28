@@ -1,0 +1,3 @@
+# The folowing libraries are used which can be installed using pip install:
+# - nltk
+# - nltk.sentiment.vader

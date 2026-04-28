@@ -1,0 +1,4 @@
+# Task - 6
+# We will be using the follwing frameworks and wsgi for the Task
+# - Flask==2.2.3
+# - gunicorn==20.1.0
